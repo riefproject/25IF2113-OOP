@@ -2,7 +2,12 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/OOP.iml" filepath="$PROJECT_DIR$/OOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/OOP.iml" filepath="$PROJECT_DIR$/.idea/OOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/w01/w01.iml" filepath="$PROJECT_DIR$/w01/w01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/w4/w4.iml" filepath="$PROJECT_DIR$/w4/w4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/w5/w5.iml" filepath="$PROJECT_DIR$/w5/w5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/w6/w6.iml" filepath="$PROJECT_DIR$/w6/w6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/w7t/w7t.iml" filepath="$PROJECT_DIR$/w7t/w7t.iml" />
     </modules>
   </component>
 </project>
